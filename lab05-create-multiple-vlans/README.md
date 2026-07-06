@@ -29,7 +29,7 @@ Benefits of VLANs include:
 
 In Cisco switches, VLANs are created using the VLAN database and switch ports are assigned to the desired VLAN. Each VLAN acts as an independent broadcast domain.
 
-In this experiment, three VLANs were created:
+In this experiment, four VLANs were created:
 
 | VLAN ID | VLAN Name | Devices  |
 | ------- | --------- | -------- |
@@ -88,22 +88,22 @@ Assuming:
 
 | Device | IP Address  |
 | ------ | ----------- |
-| PC3    | 192.152.1.2 |
-| PC4    | 192.152.1.3 |
+| PC2    | 192.152.1.2 |
+| PC3    | 192.152.1.3 |
 
 **VLAN 30:**
 
 | Device | IP Address  |
 | ------ | ----------- |
-| PC5    | 192.152.2.2 |
-| PC6    | 192.152.2.3 |
+| PC4    | 192.152.2.2 |
+| PC5    | 192.152.2.3 |
 
 **VLAN 40:**
 
 | Device | IP Address  |
 | ------ | ----------- |
-| PC7    | 192.152.3.2 |
-| PC8    | 192.152.3.3 |
+| PC6    | 192.152.3.2 |
+| PC7    | 192.152.3.3 |
 
 Subnet Mask for all devices:
 

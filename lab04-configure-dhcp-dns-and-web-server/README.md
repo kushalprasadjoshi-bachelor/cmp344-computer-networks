@@ -1,14 +1,14 @@
-# Lab 4: Configuration of DHCP, DNS, and Web Servers with Dynamic IP Addressing and Website Access Across Networks**
+# Lab 4: Configuration of DHCP, DNS, and Web Servers with Dynamic IP Addressing and Website Access Across Networks
 
 ## Objectives
 
-* To configure a DHCP server for automatic IP address allocation.
-* To configure a DNS server for domain name resolution.
-* To configure a Web Server and host a website.
-* To configure DHCP Relay Agent using the router.
-* To assign dynamic IP addresses to client devices.
-* To access a hosted website using a domain name from another network.
-* To verify communication between client and server networks through a router.
+- To configure a DHCP server for automatic IP address allocation.
+- To configure a DNS server for domain name resolution.
+- To configure a Web Server and host a website.
+- To configure DHCP Relay Agent using the router.
+- To assign dynamic IP addresses to client devices.
+- To access a hosted website using a domain name from another network.
+- To verify communication between client and server networks through a router.
 
 ---
 
@@ -24,16 +24,16 @@ A **Web Server** hosts websites and responds to HTTP requests from clients. User
 
 In large networks, servers are often placed in a dedicated server network separate from user devices. Since DHCP requests are broadcast messages and routers do not forward broadcasts by default, a **DHCP Relay Agent** is required. Cisco routers use the `ip helper-address` command to forward DHCP requests from client networks to a remote DHCP server.
 
-In this experiment, two different networks were created:
-
-* User Network: 192.168.1.0/24
-* Server Network: 192.168.2.0/24
-
-The DHCP, DNS, and Web Servers were placed in the server network. A router connected both networks and acted as a DHCP Relay Agent. Clients obtained IP addresses dynamically from the DHCP server, resolved domain names through the DNS server, and accessed a website hosted on the Web Server.
-
 ---
 
 ## Implementation
+
+In this experiment, two different networks were created:
+
+- User Network: 192.168.1.0/24
+- Server Network: 192.168.2.0/24
+
+The DHCP, DNS, and Web Servers were placed in the server network. A router connected both networks and acted as a DHCP Relay Agent. Clients obtained IP addresses dynamically from the DHCP server, resolved domain names through the DNS server, and accessed a website hosted on the Web Server.
 
 ### Network Topology
 
@@ -56,6 +56,7 @@ Network: 192.168.2.0/24
                                         DHCP Server  : 192.168.2.2
 Router2 (192.168.2.1) --- Switch1 ----  DNS Server   : 192.168.2.3
                                         Web Server   : 192.168.2.4
+                                        Admin PC
 ```
 
 ### IP Addressing Table
@@ -67,6 +68,7 @@ Router2 (192.168.2.1) --- Switch1 ----  DNS Server   : 192.168.2.3
 | DHCP Server   | 192.168.2.2          |
 | DNS Server    | 192.168.2.3          |
 | Web Server    | 192.168.2.4          |
+| Admin PC      | Dynamically Assigned |
 | Client PCs    | Dynamically Assigned |
 
 Subnet Mask for all devices:
@@ -113,10 +115,9 @@ DNS Service was enabled.
 
 #### DNS Record
 
-| Domain Name    | IP Address  |
-| -------------- | ----------- |
-| www.demo.com   | 192.168.2.4 |
-
+| Domain Name  | IP Address  |
+| ------------ | ----------- |
+| www.demo.com | 192.168.2.4 |
 
 ### Web Server Configuration
 
@@ -175,10 +176,10 @@ Select DHCP
 
 The DHCP server automatically assigned:
 
-* IP Address
-* Subnet Mask
-* Default Gateway
-* DNS Server Address
+- IP Address
+- Subnet Mask
+- Default Gateway
+- DNS Server Address
 
 Example:
 

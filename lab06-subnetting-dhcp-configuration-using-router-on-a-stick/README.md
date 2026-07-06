@@ -1,20 +1,22 @@
-# Lab 6: VLAN Creation and DHCP Configuration Using Router-on-a-Stick
+# Lab 6: Subnetting and DHCP Configuration Using Router-on-a-Stick
 
 ## Objectives
 
-* To understand the concept of Virtual Local Area Networks (VLANs).
-* To subnet a network into multiple VLANs.
-* To create VLANs on a switch.
-* To assign switch ports to VLANs.
-* To configure trunk links between a switch and a router.
-* To implement Inter-VLAN Routing using Router-on-a-Stick.
-* To configure the router as a DHCP server.
-* To dynamically assign IP addresses to devices in different VLANs.
-* To verify communication within and across VLANs.
+- To understand the concept of subnetting.
+- To subnet a network into multiple VLANs.
+- To create VLANs on a single switch.
+- To assign switch ports to VLANs.
+- To configure trunk links between a switch and a router.
+- To implement Inter-VLAN Routing using Router-on-a-Stick.
+- To configure the router as a DHCP server.
+- To dynamically assign IP addresses to devices in different VLANs.
+- To verify communication within and across VLANs.
 
 ---
 
 ## Theory
+
+Subnetting is a process of creating multiple LANs with the available network address. This allows the available set of IP address to be fragmented and used for the creation of multiple broadcast domains.
 
 A Virtual Local Area Network (VLAN) is a logical division of a switched network that creates separate broadcast domains within the same physical infrastructure. VLANs improve security, reduce unnecessary broadcasts, and simplify network management.
 
@@ -22,13 +24,11 @@ By default, devices in different VLANs cannot communicate because VLANs create s
 
 Router-on-a-Stick is a technique that uses a single physical router interface divided into multiple logical subinterfaces. Each subinterface is associated with a VLAN and acts as its default gateway.
 
-Dynamic Host Configuration Protocol (DHCP) is used to automatically assign IP addresses, subnet masks, default gateways, and DNS server information to clients. In this experiment, the router acts as the DHCP server for all VLANs.
+Dynamic Host Configuration Protocol (DHCP) is used to automatically assign IP addresses, subnet masks, default gateways, and DNS server information to clients. In this experiment, the router acts as the DHCP server for all VLANs. A layer 3 device such as router can be used as DHCP server.
 
----
+### Network Design
 
-## Network Design
-
-### VLAN Information
+#### VLAN Information
 
 | VLAN ID | VLAN Name | Devices      |
 | ------- | --------- | ------------ |
@@ -36,8 +36,7 @@ Dynamic Host Configuration Protocol (DHCP) is used to automatically assign IP ad
 | 20      | IT        | PC1, Laptop1 |
 | 30      | Admin     | PC2, Laptop2 |
 
-
-### Subnetting
+#### Subnetting
 
 Given Network:
 
@@ -267,10 +266,10 @@ Select DHCP
 
 The router automatically assigns:
 
-* IP Address
-* Subnet Mask
-* Default Gateway
-* DNS Server
+- IP Address
+- Subnet Mask
+- Default Gateway
+- DNS Server
 
 ### Verification
 
@@ -325,7 +324,7 @@ Three VLANs were successfully created and configured on a single switch. A trunk
 
 # Conclusion
 
-The network was successfully divided into three VLANs through subnetting. VLANs were configured on the switch, and Inter-VLAN Routing was implemented using Router-on-a-Stick. The router provided DHCP services for all VLANs, automatically assigning IP addresses to clients. 
+The network was successfully divided into three VLANs through subnetting. VLANs were configured on the switch, and Inter-VLAN Routing was implemented using Router-on-a-Stick. The router provided DHCP services for all VLANs, automatically assigning IP addresses to clients.
 
 ---
 
