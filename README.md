@@ -1,3 +1,10 @@
+## 🔗 Projects & Lab Assessment
+
+[![Socket Chat App](https://img.shields.io/badge/Socket%20Chat%20App-Project-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/kushalprasadjoshi-bachelor/socket-chat-app)
+
+[![Cisco Packet Tracer](https://img.shields.io/badge/Cisco%20Packet%20Tracer-Lab%20Assessment-1BA0D7?style=for-the-badge\&logo=cisco\&logoColor=white)](./lab-exam/)
+
+
 # Installing Cisco Packet Tracer on Windows
 
 ## Overview
